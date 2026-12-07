@@ -63,7 +63,7 @@ nav a:hover{color:var(--tang)}
 .port{position:relative;justify-self:center;width:min(100%,500px);aspect-ratio:1}
 .port .rim{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff,#cfd9e2 45%,#9fb0c0 75%,#e9eff4);box-shadow:0 30px 60px -30px rgba(16,26,102,.6)}
 .port .glass{position:absolute;inset:7%;border-radius:50%;overflow:hidden;box-shadow:inset 0 0 0 10px #22305f,inset 0 0 40px rgba(0,0,0,.4)}
-.port .glass img{width:100%;height:100%;object-fit:cover}
+.drum{display:block;width:100%;height:100%;animation:turn 3.5s linear infinite}
 .port .glass::after{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.45) 0 18%,transparent 34%)}
 .port .spin{position:absolute;inset:3.5%;border-radius:50%;border:3px dashed rgba(27,42,158,.35);animation:turn 18s linear infinite}
 .port .tag{position:absolute;right:-4%;bottom:8%;background:var(--sun);color:var(--blue-ink);border-radius:50%;width:132px;height:132px;display:grid;place-items:center;text-align:center;font:600 1rem/1.05 Fredoka;transform:rotate(-10deg);box-shadow:0 10px 0 -2px rgba(16,26,102,.15)}
@@ -71,7 +71,7 @@ nav a:hover{color:var(--tang)}
 .bub{position:absolute;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,rgba(255,255,255,.25) 60%,rgba(142,227,239,.4));box-shadow:inset 0 0 0 1px rgba(255,255,255,.8);animation:float 7s ease-in-out infinite}
 @keyframes turn{to{transform:rotate(360deg)}}
 @keyframes float{50%{transform:translateY(-14px)}}
-@media (prefers-reduced-motion:reduce){.port .spin,.bub{animation:none}}
+@media (prefers-reduced-motion:reduce){.port .spin,.bub,.drum{animation:none}}
 .wave{position:absolute;left:0;right:0;bottom:-1px;height:60px;width:100%}
 
 /* what we fix */
@@ -158,7 +158,6 @@ footer a:hover{color:var(--sun)}
   .hero-top{display:grid;grid-template-columns:minmax(0,1fr) 96px;gap:12px;align-items:center}
   .hero h1{font-size:2.15rem}
   .mini{display:block;width:96px;height:96px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px #fff,0 0 0 9px #9fb0c0}
-  .mini img{width:100%;height:100%;object-fit:cover}
   .hero .lede{font-size:1rem;margin:12px 0 16px}
   .calls{padding:16px 14px 14px;border-radius:22px}
   .calls h2{font-size:1.15rem}
@@ -209,7 +208,7 @@ footer a:hover{color:var(--sun)}
     <div>
       <div class="hero-top">
         <h1 id="h1">Stopped spinning? <span class="swirl">We’ll get it going round again.</span></h1>
-        <div class="mini"><img src="https://picsum.photos/id/326/300/300" alt="Placeholder photo: an AAC engineer at a washing machine"></div>
+        <div class="mini"><svg class="drum" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="50" fill="#16215a"/><circle r="46" fill="#1d2b70"/><g fill="none" stroke="#8EE3EF" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="0 6.1" opacity=".55"><circle r="39"/><circle r="31"/><circle r="23"/><circle r="15"/></g><g fill="#C9F3F8"><rect x="-3.5" y="-45" width="7" height="31" rx="3.5"/><rect x="-3.5" y="-45" width="7" height="31" rx="3.5" transform="rotate(120)"/><rect x="-3.5" y="-45" width="7" height="31" rx="3.5" transform="rotate(240)"/></g><circle r="7" fill="#8EE3EF"/><circle r="3" fill="#16215a"/></svg></div>
       </div>
       <p class="lede">Washing machines, dryers, cookers, fridges, freezers, dishwashers and microwaves, fixed in your home by a local family firm. Every repair guaranteed for 12 months.</p>
       <div class="calls" id="call">
@@ -228,7 +227,7 @@ footer a:hover{color:var(--sun)}
     <div class="port" aria-hidden="true">
       <div class="rim"></div>
       <div class="spin"></div>
-      <div class="glass"><img src="https://picsum.photos/id/326/900/900" alt=""></div>
+      <div class="glass"><svg class="drum" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="50" fill="#16215a"/><circle r="46" fill="#1d2b70"/><g fill="none" stroke="#8EE3EF" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="0 6.1" opacity=".55"><circle r="39"/><circle r="31"/><circle r="23"/><circle r="15"/></g><g fill="#C9F3F8"><rect x="-3.5" y="-45" width="7" height="31" rx="3.5"/><rect x="-3.5" y="-45" width="7" height="31" rx="3.5" transform="rotate(120)"/><rect x="-3.5" y="-45" width="7" height="31" rx="3.5" transform="rotate(240)"/></g><circle r="7" fill="#8EE3EF"/><circle r="3" fill="#16215a"/></svg></div>
       <div class="tag"><span><b>12</b>month<br>guarantee</span></div>
     </div>
   </div>
